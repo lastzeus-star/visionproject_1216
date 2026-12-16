@@ -17,3 +17,7 @@ credentials.*
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Streamlit secrets and test caches
+.streamlit/secrets.toml
+.pytest_cache/
